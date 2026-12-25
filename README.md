@@ -1,75 +1,74 @@
-# EzOS-Linux
-EzOS is a lightweight, fast, and minimalist Linux distribution built from scratch.
+# Ezyx Linux
 
-**An independent Linux distribution built from the ground up.**
+**An independent Linux distribution project focused on building a customizable, understandable, and lightweight operating system.**
 
-EzOS is an open-source Linux distribution project focused on building a customizable, lightweight, and independently developed operating system.
+Ezyx Linux (pronounced “이직스 리눅스”) is an independently developed Linux distribution project. Its development explores building and configuring a Linux system with **Linux From Scratch (LFS)** as an initial foundation, while working toward a more reproducible and automated build process.
 
-The project is being developed from scratch, with Linux From Scratch (LFS) as its initial foundation.
+> Ezyx Linux is under active development. This repository does not currently provide an official installer, downloadable ISO image, package repository, or stable release.
 
-> EzOS is currently in its early development stage. Packages, installation images, and a complete operating system have not yet been released.
-
-## Project Goals
+## Project goals
 
 - Build an independent Linux distribution.
-- Develop a customizable operating system.
-- Automate system building and package management.
-- Provide a transparent and open-source development process.
-- Create a distribution that users can understand, modify, and build themselves.
+- Keep the system customizable and understandable.
+- Reduce repetitive manual work through build automation.
+- Document technical decisions and development progress.
+- Publish the source and development process openly.
 
-## Technical Direction
+## Technical direction
 
-| Component           | Status          |
-| ------------------- | --------------- |
-| Linux kernel        | Planned         |
-| Base system         | Planned         |
-| Init system (dinit) | Planned         |
-| Package manager     | Not implemented |
-| Desktop environment | Planned         |
-| Installation system | Planned         |
-| ISO image           | Not available   |
+| Area | Direction | Status |
+| --- | --- | --- |
+| Base system | Linux From Scratch (LFS) exploration | In development |
+| Linux kernel | Build and configure a custom kernel | In development |
+| Init system | Evaluating init-system choices, including dinit | Planned |
+| Build process | Reproducible and automated system construction | Planned |
+| Package management | Define a package management approach | Not implemented |
+| Desktop environment | Configurable desktop experience | Planned |
+| Installer and ISO | Installation media for supported systems | Not available |
 
-## Development Status
+The table describes project direction, not a promise that every component is already implemented or shipped.
 
-**Current stage: Project initialization**
+## Development status
 
-EzOS is currently being re-established as a new public project.
+**Current stage: Early development**
 
-There are no official package repositories, downloadable installation images, or stable releases yet.
+The project is moving beyond its initial naming and repository setup toward system design, repeatable builds, and technical documentation. The exact supported hardware, installation workflow, package format, and release process have not yet been finalized.
 
-Development plans and technical documentation will be published as the project progresses.
+No official ISO or stable release is currently published.
 
-## Project Roadmap
+## Roadmap
 
-- [x] Create the public GitHub project
-- [x] Establish the project identity
-- [ ] Design the base system
+- [x] Establish the public source repository
+- [x] Define the Ezyx Linux project identity
+- [ ] Document the initial base-system design
+- [ ] Make the system build process repeatable
 - [ ] Develop build automation
-- [ ] Establish package management
-- [ ] Build the initial operating system
+- [ ] Decide and implement package management
+- [ ] Define the supported init-system configuration
 - [ ] Create installation media
-- [ ] Publish the first ISO release
+- [ ] Publish the first experimental ISO
 
-## Languages
+Roadmap items will be marked complete only when the corresponding work is available in this repository.
 
-- Korean
-- English
+## Contributing
+
+Issues, bug reports, documentation improvements, and code contributions are welcome. Please describe proposed changes clearly and include relevant system details when reporting a problem.
 
 ## License
 
-EzOS is licensed under the **GNU General Public License v3.0 (GPL-3.0)**.
+Ezyx Linux is licensed under the **GNU General Public License v3.0 (GPL-3.0)**.
 
 See [LICENSE](LICENSE) for details.
 
-## Project Information
+## Project information
 
-- Project name: EzOS
-- Project type: Linux distribution
-- Category: Operating System / Linux
-- Development status: Early development
-- License: GPL-3.0
-- Source hosting: GitHub
+- **Name:** Ezyx Linux
+- **Type:** Independent Linux distribution
+- **Initial system-building foundation:** Linux From Scratch (LFS)
+- **Development stage:** Early development
+- **License:** GPL-3.0
+- **Source code:** GitHub
 
 ---
 
-**EzOS — Building an independent Linux distribution.**
+**Ezyx Linux — Build it. Understand it. Make it yours.**
