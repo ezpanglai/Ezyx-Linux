@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Ezyx Linux</title>
+  <desc id="desc">Ezyx Linux project banner with a cyan geometric mark on a dark background.</desc>
+  <defs>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#42BFFF" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#080B12" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" rx="28" fill="#080B12"/>
+  <rect width="1200" height="360" rx="28" fill="url(#glow)"/>
+  <g opacity=".16" stroke="#42BFFF" fill="none">
+    <path d="M760 0v360M880 0v360M1000 0v360M1120 0v360"/>
+    <path d="M700 60h500M700 150h500M700 240h500M700 330h500"/>
+  </g>
+  <g transform="translate(110 80)">
+    <rect width="200" height="200" rx="42" fill="#101827" stroke="#42BFFF" stroke-opacity=".35"/>
+    <path d="M48 42h104v29H81v24h62v28H81v24h71v29H48z" fill="#42BFFF"/>
+  </g>
+  <text x="360" y="164" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="76" font-weight="700" letter-spacing="1">Ezyx Linux</text>
+  <text x="365" y="218" fill="#42BFFF" font-family="Inter,Arial,sans-serif" font-size="25" letter-spacing="5">BUILD IT. UNDERSTAND IT. MAKE IT YOURS.</text>
+  <text x="365" y="270" fill="#AAB7C8" font-family="Inter,Arial,sans-serif" font-size="19">An independent Linux distribution project</text>
+</svg>
