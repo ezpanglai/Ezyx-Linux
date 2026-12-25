@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Ezyx Linux logo</title>
+  <desc id="desc">A cyan geometric letter E inside a dark rounded square.</desc>
+  <rect width="512" height="512" rx="112" fill="#080B12"/>
+  <path d="M132 112h248v68H210v58h148v64H210v58h170v68H132z" fill="#42BFFF"/>
+  <path d="M132 112h78v316h-78z" fill="#FFFFFF" opacity=".12"/>
+  <path d="M210 238h148v64H210z" fill="#FFFFFF" opacity=".18"/>
+</svg>
