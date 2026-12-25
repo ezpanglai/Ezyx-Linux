@@ -1,0 +1,78 @@
+# Build outputs
+/build/
+/out/
+/dist/
+/output/
+/target/
+/tmp/
+/temp/
+
+# Linux kernel and LFS build artifacts
+*.o
+*.ko
+*.mod
+*.mod.c
+*.symvers
+*.order
+Module.symvers
+modules.order
+vmlinux
+System.map
+bzImage
+Image
+zImage
+initramfs*
+initrd*
+*.cpio
+*.cpio.gz
+*.cpio.xz
+
+# Compiled binaries and libraries
+*.a
+*.so
+*.so.*
+*.bin
+*.elf
+
+# Package archives
+*.tar
+*.tar.gz
+*.tar.xz
+*.tar.zst
+*.deb
+*.rpm
+*.pkg.tar.*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Virtual machines
+*.qcow2
+*.vdi
+*.vmdk
+*.ova
+
+# LFS / toolchain working directories (keep source scripts tracked)
+/sources/
+/tools/
+/cross-tools/
+/mnt-lfs/
+/lfs-root/
