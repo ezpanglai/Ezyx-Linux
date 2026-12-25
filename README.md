@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/ezyx-banner.svg" alt="Ezyx Linux" width="100%">
+</p>
+
 # Ezyx Linux
 
 **An independent Linux distribution project focused on building a customizable, understandable, and lightweight operating system.**
@@ -38,6 +42,8 @@ No official ISO or stable release is currently published.
 
 ## Roadmap
 
+The detailed development plan is maintained in **[ROADMAP.md](ROADMAP.md)**.
+
 - [x] Establish the public source repository
 - [x] Define the Ezyx Linux project identity
 - [ ] Document the initial base-system design
@@ -52,7 +58,7 @@ Roadmap items will be marked complete only when the corresponding work is availa
 
 ## Contributing
 
-Issues, bug reports, documentation improvements, and code contributions are welcome. Please describe proposed changes clearly and include relevant system details when reporting a problem.
+Issues, bug reports, documentation improvements, and code contributions are welcome. Read **[CONTRIBUTING.md](CONTRIBUTING.md)** before submitting a change.
 
 ## License
 
@@ -67,7 +73,7 @@ See [LICENSE](LICENSE) for details.
 - **Initial system-building foundation:** Linux From Scratch (LFS)
 - **Development stage:** Early development
 - **License:** GPL-3.0
-- **Source code:** GitHub
+- **Source code:** [GitHub repository](https://github.com/ezpanglai/Ezyx-Linux)
 
 ---
 
